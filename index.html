@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>赵依然 - 产品经理</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">赵依然</a>
+            <button class="nav-toggle" id="navToggle" aria-label="切换导航">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#education">教育背景</a></li>
+                <li><a href="#experience">实习经历</a></li>
+                <li><a href="#projects">项目经历</a></li>
+                <li><a href="#skills">个人技能</a></li>
+                <li><a href="#avatar-chat" class="nav-avatar-btn">数字分身</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="avatar-container">
+                <div class="avatar-ring"></div>
+                <img src="assets/avatar.jpg" alt="赵依然" class="avatar">
+                <div class="avatar-glow"></div>
+            </div>
+            <h1 class="hero-name">赵依然</h1>
+            <p class="hero-title">产品经理 / 数据产品 / AI产品 / 策略产品</p>
+            <div class="hero-contact">
+                <span class="contact-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    155-1087-3516
+                </span>
+                <span class="contact-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    zyrnju111@126.com
+                </span>
+            </div>
+            <a href="#avatar-chat" class="hero-avatar-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+                进入数字分身
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- 关于我 / 基本信息 -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">关于我</span>
+                <span class="title-en">About Me</span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-card fade-in">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>基本信息</h3>
+                    <p>赵依然，南京大学法语语言文学专业，辅修国际政治。上海外国语大学法汉口译保研生。具备跨语言、跨文化的复合背景，擅长在多元环境中进行高效沟通与产品创新。</p>
+                </div>
+                <div class="about-card fade-in">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h3>核心优势</h3>
+                    <p>具备从需求调研、产品设计到项目落地的全流程能力。拥有AIGC数字人客服0-1落地经验，精通LLM模型选型与集成，理解企业级RAG全流程。在希音主导AI数字人客服项目，4个月完成MVP交付，日均处理会话1.2万次。</p>
+                </div>
+                <div class="about-card fade-in">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                        </svg>
+                    </div>
+                    <h3>技术视野</h3>
+                    <p>了解支主流多模态模型能力边界，熟悉Agent、LoRA微调、RAG检索增强等核心技术。具备Prompt工程设计能力，擅长构建任务型指令体系。可零代码使用No Code、Trae等工具快速搭建应用原型。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 岗位理解与自我评价 -->
+    <section class="section insights" id="insights">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">岗位理解与自我评价</span>
+                <span class="title-en">Insights & Self Assessment</span>
+            </h2>
+            <div class="insights-wrapper">
+                <div class="insight-main fade-in">
+                    <div class="insight-quote">
+                        <span class="quote-mark">"</span>
+                        <p>产品经理是连接技术可能与用户需求的桥梁，需要兼具商业洞察、技术理解与用户体验的复合能力。在AI时代，产品经理更需要理解技术边界，将AI能力转化为用户可感知的价值。</p>
+                        <span class="quote-mark closing">"</span>
+                    </div>
+                </div>
+                <div class="insights-grid">
+                    <div class="insight-card fade-in">
+                        <div class="insight-number">01</div>
+                        <h4>AI产品思维</h4>
+                        <p>深度参与AIGC数字人从0到1的落地，理解LLM模型选型、RAG检索、多模态集成的技术路径，能够与技术团队高效协同，推动AI产品商业化。</p>
+                    </div>
+                    <div class="insight-card fade-in">
+                        <div class="insight-number">02</div>
+                        <h4>数据驱动决策</h4>
+                        <p>围绕用户行为搭建数据指标体系，通过A/B测试、数据分析优化产品决策。主导达人搜索转化链路优化，点击率提升18%。</p>
+                    </div>
+                    <div class="insight-card fade-in">
+                        <div class="insight-number">03</div>
+                        <h4>跨文化沟通</h4>
+                        <p>法语C2水平，英语CET-6 553分，具备多语言沟通能力。在希音项目中对接口8家海外KA客户，理解跨境电商本地化需求。</p>
+                    </div>
+                    <div class="insight-card fade-in">
+                        <div class="insight-number">04</div>
+                        <h4>持续学习能力</h4>
+                        <p>从法语文学到法汉口译，从跨境营销到AI产品，始终保持开放学习心态。获得多项翻译竞赛奖项，展现持续精进的特质。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育背景 -->
+    <section class="section education" id="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">教育背景</span>
+                <span class="title-en">Education</span>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>上海外国语大学</h3>
+                            <span class="timeline-date">2024.09 - 2027.06</span>
+                        </div>
+                        <p class="timeline-subtitle">法汉口译专业 · 硕士在读</p>
+                        <p class="timeline-desc">保研至上海外国语大学高级翻译学院，同时被卓越学院（精英班·国际政治荣誉学位）录取。</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>巴黎第七大学</h3>
+                            <span class="timeline-date">2022.05 - 2023.05</span>
+                        </div>
+                        <p class="timeline-subtitle">交换生项目</p>
+                        <p class="timeline-desc">法国知名公立大学，完成跨文化交流与学术研究课程。</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>南京大学</h3>
+                            <span class="timeline-date">2020.09 - 2024.06</span>
+                        </div>
+                        <p class="timeline-subtitle">法语语言文学 · 学士</p>
+                        <p class="timeline-desc">法语系口译比赛三等奖、韩素音国际翻译大赛优秀奖、lscat江苏省笔译大赛汉译法一等奖及笔译之星、法译汉三等奖、2020/2021年人民奖学金。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实习经历 -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">实习经历</span>
+                <span class="title-en">Experience</span>
+            </h2>
+            <div class="experience-list">
+                <!-- 希音 -->
+                <div class="experience-card fade-in">
+                    <div class="experience-header">
+                        <div class="experience-company">
+                            <h3>希音 SHEIN</h3>
+                            <span class="experience-period">2024.02 - 2024.08</span>
+                        </div>
+                        <p class="experience-role">产品经理 · AIGC数字人项目</p>
+                    </div>
+                    <div class="experience-content">
+                        <div class="experience-highlight">
+                            <span class="highlight-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                </svg>
+                            </span>
+                            <span>4个月完成数字人客服MVP交付，日均处理会话1.2万次，响应时间22秒，人工转接率降低35%</span>
+                        </div>
+                        <ul class="experience-details">
+                            <li><strong>AI客服落地：</strong>深度参与AIGC数字人AI电商智能客服项目，依托希音自研Polyglot多语言系统，聚焦跨境电商多语言、跨时区、高并发痛点，落地多语言在线咨询、退换货指导、尺码查询三大场景。</li>
+                            <li><strong>竞品剖析：</strong>分析沃丰科技Udesk、Zendesk等头部竞品，从多语言适配、模型成本、技术门槛、跨境合规等维度形成详细报告，明确核心能力集成目标。</li>
+                            <li><strong>模型集成：</strong>参与LLM大模型底座选型，集成数字人三维重建、RAG检索增强、端到端语音语言大模型、TTS、ASR等核心能力。</li>
+                            <li><strong>应用落地：</strong>协同数据与算法团队，设计多维度测评指标，推动SAAS化部署及API服务能力落地，适配在线聊天、视频客服等多渠道场景。</li>
+                        </ul>
+                        <div class="experience-stats">
+                            <div class="stat">
+                                <span class="stat-number" data-target="3">3</span>
+                                <span class="stat-label">海外KA客户</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-target="8">8</span>
+                                <span class="stat-label">主流语言</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1.2<span class="stat-unit">万</span></span>
+                                <span class="stat-label">日均会话</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-target="22">22</span>
+                                <span class="stat-unit">秒</span>
+                                <span class="stat-label">响应时间</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EasyKOL -->
+                <div class="experience-card fade-in">
+                    <div class="experience-header">
+                        <div class="experience-company">
+                            <h3>宁波意赋科技 EasyKOL</h3>
+                            <span class="experience-period">2025.09 - 2026.03</span>
+                        </div>
+                        <p class="experience-role">产品经理 · 海外达人营销平台</p>
+                    </div>
+                    <div class="experience-content">
+                        <div class="experience-highlight">
+                            <span class="highlight-icon">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    <polyline points="17 6 23 6 23 12"/>
+                                </svg>
+                            </span>
+                            <span>达人搜索点击率提升18%，收藏转化率提升12%，Campaign后台效率提升30%</span>
+                        </div>
+                        <ul class="experience-details">
+                            <li><strong>需求拆解：</strong>基于用户访谈与运营反馈，梳理跨境商家在达人营销流程中的核心痛点，完成用户画像与业务流程梳理，输出达人筛选、批量建联等模块需求文档。</li>
+                            <li><strong>功能推进：</strong>参与AI搜索与SimilarCreator功能优化，通过调整达人标签结构与搜索条件组合逻辑，提升细分行业达人匹配准确率；协助设计达人详情页信息架构。</li>
+                            <li><strong>数据优化：</strong>围绕达人搜索转化链路搭建核心数据监测指标，持续跟踪搜索点击率、达人收藏率、邮件触达率等关键数据表现，推动搜索推荐词与标签体系优化。</li>
+                        </ul>
+                        <div class="experience-tags">
+                            <span class="tag">TikTok</span>
+                            <span class="tag">YouTube</span>
+                            <span class="tag">Instagram</span>
+                            <span class="tag">AI搜索</span>
+                            <span class="tag">数据埋点</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">项目经历</span>
+                <span class="title-en">Projects</span>
+            </h2>
+            <div class="project-card fade-in">
+                <div class="project-badge">
+                    <span>上海互联网大赛</span>
+                    <span class="badge-rank">跨境AI创新赛道 三等奖</span>
+                </div>
+                <h3 class="project-title">AI跨境电商智能选品适配系统</h3>
+                <p class="project-period">2025.03 - 2025.06 · 产品经理</p>
+                <div class="project-content">
+                    <p>针对跨境电商选品盲目、本土化适配不足等痛点，依托AI大数据分析、NLP技术，研发选品决策、本土化适配、风险预警一体化系统。</p>
+                    <div class="project-highlights">
+                        <div class="highlight">
+                            <span class="highlight-value">93.7%</span>
+                            <span class="highlight-label">选品预测准确率</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-value">65%</span>
+                            <span class="highlight-label">本土化适配效率提升</span>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight-value">42%</span>
+                            <span class="highlight-label">选品成本降低</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <strong>需求调研</strong>
+                        <span>调研20家中小跨境电商企业，访谈57名负责人，收集27项需求，构建双用户画像</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>方案设计</strong>
+                        <span>完成产品原型图33张、交互流程图10份，选型LSTM及文化适配算法</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>迭代优化</strong>
+                        <span>解决数据合规、适配偏差等问题16项，组织2轮试点测试，推动3次功能优化</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 个人技能 -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">个人技能</span>
+                <span class="title-en">Skills</span>
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                        AIGC落地经验
+                    </h3>
+                    <p>具备LLM模型底座选型、模型训练、评估、测评到业务落地的0-1经验，了解主流多模态模型应用能力与技术边界。</p>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        前沿技术实践
+                    </h3>
+                    <p>了解企业级RAG落地全流程、熟悉知识库数据治理，Chunk策略及向量部署方案选型；熟悉Agent、LoRA微调、ControlNet控制与智能对话系统核心原理。</p>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="4 17 10 11 4 5"/>
+                            <line x1="12" y1="19" x2="20" y2="19"/>
+                        </svg>
+                        Prompt工程
+                    </h3>
+                    <p>擅长编写Prompt，精通指令遵从、Few-shot、结构化Prompt等设计与调优技巧，具备高效构建任务型指令体系的能力。</p>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                        Vibe Coding能力
+                    </h3>
+                    <p>熟练掌握No Code、Trae等氛围编程工具，可零代码搭建应用部署，擅长自然语言交互与可视化配置优化。</p>
+                </div>
+            </div>
+            <div class="skills-extra fade-in">
+                <div class="extra-item">
+                    <h4>产品工具</h4>
+                    <p>Axure、墨刀、Visio、Xmind、Office</p>
+                </div>
+                <div class="extra-item">
+                    <h4>语言技能</h4>
+                    <p>法语（Dalf C1:72分，C2: 63分，CATTI二级口译）<br>英语（CET-6: 553分，CET-4: 578分）</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数字分身对话区 -->
+    <section class="section avatar-chat" id="avatar-chat">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-cn">数字分身</span>
+                <span class="title-en">Digital Avatar</span>
+            </h2>
+            <div class="avatar-chat-wrapper">
+                <div class="avatar-chat-header">
+                    <div class="avatar-mini">
+                        <img src="assets/avatar.jpg" alt="赵依然">
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div class="avatar-info">
+                        <h3>赵依然的数字分身</h3>
+                        <p>基于简历训练的AI助手，可以回答关于赵依然的各类问题</p>
+                    </div>
+                </div>
+                <div class="chat-container">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message message-bot">
+                            <div class="message-avatar">
+                                <img src="assets/avatar.jpg" alt="AI">
+                            </div>
+                            <div class="message-content">
+                                <p>你好！我是赵依然的数字分身，基于她的简历和背景信息训练。有什么关于她的问题，都可以问我！</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-container">
+                        <input type="text" id="chatInput" placeholder="问我任何关于赵依然的问题..." autocomplete="off">
+                        <button id="sendBtn" aria-label="发送">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3>赵依然</h3>
+                    <p>产品经理 / AI产品 / 数据产品</p>
+                    <div class="footer-contact">
+                        <a href="mailto:zyrnju111@126.com">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            zyrnju111@126.com
+                        </a>
+                        <a href="tel:155-1087-3516">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            155-1087-3516
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 赵依然. All rights reserved.</p>
+                    <p class="footer-note">期待与您合作</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
